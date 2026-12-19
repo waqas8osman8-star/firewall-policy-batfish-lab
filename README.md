@@ -66,3 +66,23 @@ matters a lot too: specific permits first, deny all at the end, and the
 anti-spoofing denies on the outside interface before any permit. Segmenting
 the network only counts if you verify it, in this case LAN unreachable from
 outside and DMZ reachable on 80/443 only.
+
+## Evidence
+
+Screenshots from my lab document, in the order I took them: the firewall
+config with both ACLs, the edge/LAN/DMZ configs, the Batfish test setup, and
+my answers to the lab questions.
+
+![Lab screenshot 1](evidence/lab-screenshot-1.png)
+
+![Lab screenshot 2](evidence/lab-screenshot-2.png)
+
+![Lab screenshot 3](evidence/lab-screenshot-3.png)
+
+![Lab screenshot 4](evidence/lab-screenshot-4.png)
+
+![Lab screenshot 5](evidence/lab-screenshot-5.png)
+
+![Lab screenshot 6](evidence/lab-screenshot-6.png)
+
+![Lab screenshot 7](evidence/lab-screenshot-7.png)
